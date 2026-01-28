@@ -1,9 +1,14 @@
+--------------------------------------------
+-- generated with dist/build-distinfo.rua --
+--------------------------------------------
+
 name = "simplexnoise"
 files = {
-	["2d.lua"] = "simplexnoise/2d.lua",
-	["3d.lua"] = "simplexnoise/3d.lua",
-	["LICENSE"] = "simplexnoise/LICENSE",
-	["README.md"] = "simplexnoise/README.md",
+	"2d.lua",
+	"3d.lua",
+	"LICENSE",
+	"README.md",
+	"distinfo",
 }
 deps = {
 	"ext",
